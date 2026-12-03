@@ -9,6 +9,7 @@ from typing import Dict, List
 
 import pdal
 
+from pdaltools.check_las import check_pdal_can_open_file_with_retry_decorator
 from pdaltools.standardize_format import get_writer_parameters
 from pdaltools.unlock_file import copy_and_hack_decorator
 
@@ -68,6 +69,7 @@ def dict_to_pdal_assign_list(d: Dict, output_attribute: str = "Classification", 
 
 
 @copy_and_hack_decorator
+@check_pdal_can_open_file_with_retry_decorator(delay=10, filepath="output_file")
 def replace_values(
     input_file: str,
     output_file: str,
