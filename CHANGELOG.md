@@ -1,3 +1,6 @@
+# not yet released
+- [update] use check in replace_attributes_in_las
+
 # 1.18.1
 - [fix] Add logs when `check_las` is successful
 - [new] estimate_and_compare_trajectory tool to estimate a sensor trajectory from multiple returns and can compare it with a reference trajectory.
