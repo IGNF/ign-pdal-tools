@@ -1,4 +1,4 @@
-# not yet released
+# 1.18.2
 - [update] use check in replace_attributes_in_las
 
 # 1.18.1
